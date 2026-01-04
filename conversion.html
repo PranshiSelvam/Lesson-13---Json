@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id = "conversion"></p>
+    <script>
+        var myObject = {Name:"pranshi", age: 14, grade: 9 }
+        var Json = JSON.stringify(myObject)
+        var newobj = JSON.parse(Json)
+        document.getElementById("conversion").innerHTML = "My name is " + newobj.Name + ". I am " + newobj.age + " years old and I study in " + newobj.grade + " grade. "; 
+
+    </script>
+</body>
+</html>

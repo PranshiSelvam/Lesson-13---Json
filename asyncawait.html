@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id = "async/await"></p>
+    <script>
+        async function addition (a,b) {
+            result = await a+b; 
+            display(result)
+        }
+        function display (result) {
+            document.getElementById("async/await").innerHTML = result
+        }
+        addition(6,7)
+    </script>
+</body>
+</html>
